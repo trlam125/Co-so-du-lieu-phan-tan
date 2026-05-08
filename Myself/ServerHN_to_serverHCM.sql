@@ -1,0 +1,1 @@
+select * from LINK1.quan_ly_xe_demo_HCM.dbo.xe

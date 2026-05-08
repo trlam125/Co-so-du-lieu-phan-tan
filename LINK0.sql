@@ -1,0 +1,1 @@
+SELECT * FROM LINK_TO_SERVER.QuanLyToaNha.dbo.ToaNha
